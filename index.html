@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="永润智配钟点工共享调度台，跨部门共享空闲时段、核实意愿、班次核时与费用对账。仅限合成数据演练。">
+<title>永润智配 · 钟点工共享调度台</title>
+<link rel="icon" href="./logo.svg">
+<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./people.css">
+<link rel="stylesheet" href="./balance.css">
+<link rel="stylesheet" href="./ledger.css">
+</head><body>
+<section id="load"><div class="card stack pad"><img src="./logo.svg" width="54" alt=""><h2>永润智配 · 共享调度台</h2><div class="muted" id="progress">正在连接演练服务…</div><progress max="100" value="4"></progress><button hidden class="btn" onclick="location.reload()">重新加载</button></div></section>
+<div id="app" hidden><aside id="side"></aside><div id="stage"><header id="top"></header><main><div id="head"></div><div id="page"></div></main></div></div>
+<dialog id="dialog"></dialog><div id="toast" role="status"></div>
+<script src="./runtime.js"></script><script type="module" src="./app.js"></script>
+</body></html>
